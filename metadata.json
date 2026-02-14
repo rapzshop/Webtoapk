@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AppifyWeb - Web-to-App Converter",
+  "description": "Convert any URL or raw HTML into a fully customized Progressive Web App (PWA) experience with AI-powered optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
